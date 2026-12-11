@@ -1,4 +1,4 @@
-package homework.h01;
+package homework.h01.t1;
 
 // base
 // https://leetcode.com/problems/palindrome-number/

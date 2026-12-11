@@ -1,4 +1,6 @@
-https://leetcode.com/problems/reverse-string/
+package homework.h10.h2;
+
+// https://leetcode.com/problems/reverse-string/
 
 class Solution {
     public void reverseString(char[] s) {

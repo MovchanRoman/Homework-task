@@ -1,4 +1,8 @@
-https://leetcode.com/problems/count-pairs-whose-sum-is-less-than-target/
+package homework.h08.t2;
+
+import java.util.List;
+
+// https://leetcode.com/problems/count-pairs-whose-sum-is-less-than-target/
 
 
 class Solution {

@@ -1,4 +1,6 @@
-https://leetcode.com/problems/number-of-good-pairs/
+package homework.h09.t1;
+
+// https://leetcode.com/problems/number-of-good-pairs/
 
 
 class Solution {

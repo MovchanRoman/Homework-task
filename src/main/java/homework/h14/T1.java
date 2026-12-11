@@ -1,4 +1,6 @@
-https://leetcode.com/problems/remove-all-adjacent-duplicates-in-string/
+package homework.h14.t1;
+
+// https://leetcode.com/problems/remove-all-adjacent-duplicates-in-string/
 
 
 class Solution {

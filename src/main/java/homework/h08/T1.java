@@ -1,4 +1,6 @@
-https://leetcode.com/problems/max-consecutive-ones/
+package homework.h08.t1;
+
+// https://leetcode.com/problems/max-consecutive-ones/
 
 class Solution {
     public int findMaxConsecutiveOnes(int[] nums) {

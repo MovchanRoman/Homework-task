@@ -1,4 +1,4 @@
-package homework.h06;
+package homework.h06.t2;
 
 // advanced
 // https://leetcode.com/problems/string-to-integer-atoi/

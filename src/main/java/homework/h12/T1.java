@@ -1,4 +1,6 @@
-https://leetcode.com/problems/height-checker/
+package homework.h12.t1;
+
+// https://leetcode.com/problems/height-checker/
 
 import java.util.Arrays;
 

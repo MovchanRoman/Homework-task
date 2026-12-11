@@ -1,4 +1,4 @@
-package homework.h02;
+package homework.h02.t2;
 
 // advanced
 // https://leetcode.com/problems/divide-two-integers/

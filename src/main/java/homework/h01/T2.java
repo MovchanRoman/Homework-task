@@ -1,4 +1,4 @@
-package homework.h01;
+package homework.h01.t2;
 
 // advanced
 // https://leetcode.com/problems/rectangle-area/

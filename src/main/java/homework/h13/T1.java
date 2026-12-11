@@ -1,7 +1,11 @@
-https://leetcode.com/problems/first-bad-version/
+package homework.h13.t1;
+
+import homework.common.VersionControl;
+
+// https://leetcode.com/problems/first-bad-version/
 
 
-public class Solution extends VersionControl {
+class Solution extends VersionControl {
     public int firstBadVersion(int n) {
         int left = 1;
         int right = n;

@@ -1,4 +1,4 @@
-package homework.h04;
+package homework.h04.t1;
 
 // base
 // https://leetcode.com/problems/plus-one/

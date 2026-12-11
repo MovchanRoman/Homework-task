@@ -1,4 +1,4 @@
-package homework.h05;
+package homework.h05.t2;
 
 // advanced
 // https://leetcode.com/problems/rotate-image/

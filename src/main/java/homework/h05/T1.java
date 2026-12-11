@@ -1,4 +1,4 @@
-package homework.h05;
+package homework.h05.t1;
 
 // base
 // https://leetcode.com/problems/longest-common-prefix/

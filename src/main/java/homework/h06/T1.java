@@ -1,4 +1,4 @@
-package homework.h06;
+package homework.h06.t1;
 
 // base
 // https://leetcode.com/problems/reverse-words-in-a-string-iii/

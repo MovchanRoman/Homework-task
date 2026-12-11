@@ -1,3 +1,5 @@
+package homework.h07.t2;
+
 class Solution {
     public int numberOfSteps(int num) {
         int steps = 0;

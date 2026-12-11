@@ -1,4 +1,4 @@
-package homework.h02;
+package homework.h02.t1;
 
 // base
 // https://leetcode.com/problems/add-binary/

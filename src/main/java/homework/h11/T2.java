@@ -1,4 +1,6 @@
-https://leetcode.com/problems/majority-element/
+package homework.h11.t2;
+
+// https://leetcode.com/problems/majority-element/
 
 class Solution {
     public int majorityElement(int[] nums) {

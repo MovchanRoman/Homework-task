@@ -1,4 +1,9 @@
-https://leetcode.com/problems/kids-with-the-greatest-number-of-candies/
+package homework.h09.t2;
+
+import java.util.ArrayList;
+import java.util.List;
+
+// https://leetcode.com/problems/kids-with-the-greatest-number-of-candies/
 
 
 class Solution {

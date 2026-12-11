@@ -1,4 +1,8 @@
-https://leetcode.com/problems/range-sum-of-bst
+package homework.h15.t2;
+
+import homework.common.TreeNode;
+
+// https://leetcode.com/problems/range-sum-of-bst
 
 class Solution {
     public int rangeSumBST(TreeNode root, int low, int high) {

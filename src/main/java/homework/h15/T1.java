@@ -1,4 +1,8 @@
-https://leetcode.com/problems/invert-binary-tree/
+package homework.h15.t1;
+
+import homework.common.TreeNode;
+
+// https://leetcode.com/problems/invert-binary-tree/
 
 class Solution {
     public TreeNode invertTree(TreeNode root) {

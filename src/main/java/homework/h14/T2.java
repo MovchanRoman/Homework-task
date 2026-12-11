@@ -1,4 +1,8 @@
-https://leetcode.com/problems/implement-queue-using-stacks/
+package homework.h14.t2;
+
+import java.util.Stack;
+
+// https://leetcode.com/problems/implement-queue-using-stacks/
 
 class MyQueue {
 

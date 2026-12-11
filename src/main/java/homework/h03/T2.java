@@ -1,4 +1,4 @@
-package homework.h03;
+package homework.h03.t2;
 
 // advanced
 // https://leetcode.com/problems/reverse-integer/
